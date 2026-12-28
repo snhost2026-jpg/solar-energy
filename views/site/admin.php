@@ -10,7 +10,7 @@ declare(strict_types=1);
 use yii\helpers\Html;
 use yii\helpers\Url;
 
-$this->title = 'Admin Panel - Solar Inquiry Management | Solar Energy';
+$this->title = 'Admin Panel - Solar Inquiry Management | OneSolar';
 $this->params['meta_description'] = 'Admin dashboard to review and verify incoming customer solar inquiries.';
 
 // Prevent search engine indexing and caching of admin control panel

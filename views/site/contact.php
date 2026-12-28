@@ -33,7 +33,7 @@ $mailtoBody = rawurlencode(
     "Interested In: " . ($postedSubject ?: 'General Enquiry') . "\n\n" .
     "Message:\n" . ($postedBody ?: 'Please contact me regarding solar solutions.')
 );
-$directMailtoLink = "mailto:pravatkumar95@gmail.com?subject={$mailtoSubject}&body={$mailtoBody}";
+$whatsappEnquiryUrl = Yii::$app->params['whatsappUrl'] ?? 'https://wa.me/918658868780';
 
 $socials = Yii::$app->params['socials'] ?? [];
 $whatsappUrl = $socials['whatsapp'] ?? (Yii::$app->params['whatsappUrl'] ?? 'https://wa.me/918658868780');
@@ -90,15 +90,15 @@ $facebookUrl = $socials['facebook'] ?? 'https://www.facebook.com/profile.php?id=
                     </div>
                     <h2 class="section-heading mb-2">Thank You for Your Enquiry!</h2>
                     <p class="text-muted mb-2">
-                        Your enquiry has been directed to <strong class="text-break">pravatkumar95@gmail.com</strong>.
+                        Your enquiry has been received by our team.
                     </p>
                     <p class="text-muted small mb-4">
                         Our team at Dumuduma, Near Archana Enclave will reach out to you shortly on <strong><?= Html::encode($postedPhone ?: 'your phone') ?></strong>.
                     </p>
                     <div class="d-flex justify-content-center gap-3 flex-wrap">
-                        <a href="<?= Html::encode($directMailtoLink) ?>" class="btn btn-orange-hero">
-                            <i class="bi bi-envelope-paper-fill me-2"></i>
-                            <span class="text-break">Open in Mail App (pravatkumar95@gmail.com)</span>
+                        <a href="<?= Html::encode($whatsappEnquiryUrl) ?>" target="_blank" rel="noopener noreferrer" class="btn btn-success fw-bold">
+                            <i class="bi bi-whatsapp me-2"></i>
+                            <span>Chat on WhatsApp</span>
                         </a>
                         <a href="<?= Url::to(['/site/contact']) ?>" class="btn btn-outline-hero">
                             <span>Send Another Enquiry</span>
@@ -117,12 +117,11 @@ $facebookUrl = $socials['facebook'] ?? 'https://www.facebook.com/profile.php?id=
 
                             <h2 class="contact-card-heading mb-1">Tell Us What You Need</h2>
                             <p class="text-muted mb-4" style="font-size: 0.95rem;">
-                                Share a few details and your message will be sent directly to <strong class="text-break">pravatkumar95@gmail.com</strong>.
+                                Share a few details and our team will contact you shortly by phone or WhatsApp.
                             </p>
 
                             <form id="directEnquiryForm" method="post" action="<?= Url::to(['/site/contact']) ?>">
                                 <input type="hidden" name="<?= Yii::$app->request->csrfParam ?>" value="<?= Yii::$app->request->getCsrfToken() ?>">
-                                <input type="hidden" name="recipient_email" value="pravatkumar95@gmail.com">
 
                                 <div class="row g-3">
                                     <!-- Full Name -->
@@ -203,7 +202,7 @@ $facebookUrl = $socials['facebook'] ?? 'https://www.facebook.com/profile.php?id=
                                             <i class="bi bi-arrow-right ms-2"></i>
                                         </button>
                                         <span class="small text-muted text-break">
-                                            <i class="bi bi-shield-check text-orange me-1"></i> Direct mail to: <strong class="text-break">pravatkumar95@gmail.com</strong>
+                                            <i class="bi bi-shield-check text-orange me-1"></i> Response via phone or WhatsApp
                                         </span>
                                     </div>
                                 </div>
@@ -236,21 +235,7 @@ $facebookUrl = $socials['facebook'] ?? 'https://www.facebook.com/profile.php?id=
                                     </div>
                                 </div>
 
-                                <!-- 2. Email Us -->
-                                <div class="d-flex align-items-start gap-3">
-                                    <div class="contact-info-icon-circle icon-circle-blue">
-                                        <i class="bi bi-envelope-fill"></i>
-                                    </div>
-                                    <div>
-                                        <div class="contact-info-label">Email Us</div>
-                                        <div class="contact-info-primary">
-                                            <a href="mailto:pravatkumar95@gmail.com" class="text-decoration-none text-navy text-break">pravatkumar95@gmail.com</a>
-                                        </div>
-                                        <div class="contact-info-secondary">We’ll get back to you as soon as possible.</div>
-                                    </div>
-                                </div>
-
-                                <!-- 3. Visit Us -->
+                                <!-- 2. Visit Us -->
                                 <div class="d-flex align-items-start gap-3">
                                     <div class="contact-info-icon-circle icon-circle-orange">
                                         <i class="bi bi-geo-alt-fill"></i>
@@ -349,7 +334,7 @@ $facebookUrl = $socials['facebook'] ?? 'https://www.facebook.com/profile.php?id=
             <div class="contact-map-wrapper position-relative rounded-4 overflow-hidden border shadow-sm" id="officeMapContainer" style="height: 380px; background: #eef1f4;">
                 <iframe
                     id="googleLocationMap"
-                    title="Solar Energy Office - Dumuduma, Near Archana Enclave"
+                    title="OneSolar Office - Dumuduma, Near Archana Enclave"
                     src="https://maps.google.com/maps?q=Archana+Enclave,+Dumuduma,+Bhubaneswar,+Odisha&t=&z=16&ie=UTF8&iwloc=&output=embed"
                     width="100%"
                     height="100%"
@@ -363,7 +348,7 @@ $facebookUrl = $socials['facebook'] ?? 'https://www.facebook.com/profile.php?id=
                 <div class="position-absolute top-0 start-0 m-3 p-3 bg-white rounded-3 shadow-sm border d-none d-sm-block" style="max-width: 290px; z-index: 4;">
                     <div class="d-flex align-items-center gap-2 mb-1">
                         <span class="badge rounded-pill" style="background-color: #f97316;"><i class="bi bi-geo-alt-fill"></i> Office</span>
-                        <strong class="text-navy small">Solar Energy</strong>
+                        <strong class="text-navy small">OneSolar</strong>
                     </div>
                     <div class="fw-bold text-navy" style="font-size: 0.92rem;">Dumuduma, Near Archana Enclave</div>
                     <div class="text-muted" style="font-size: 0.8rem;">Bhubaneswar, Odisha • +91 86588 68780</div>
@@ -375,43 +360,49 @@ $facebookUrl = $socials['facebook'] ?? 'https://www.facebook.com/profile.php?id=
 </div>
 
 <?php
+$formsubmitEndpoint = trim((string)(Yii::$app->params['formsubmitEndpoint'] ?? ''));
+$formsubmitEndpointJson = json_encode($formsubmitEndpoint);
 $contactJs = <<<JS
 (function() {
     const form = document.getElementById('directEnquiryForm');
     const submitBtn = document.getElementById('sendEnquiryBtn');
     const submitBtnText = document.getElementById('sendEnquiryBtnText');
+    const formsubmitEndpoint = {$formsubmitEndpointJson};
 
     if (form) {
         form.addEventListener('submit', function(e) {
-            e.preventDefault();
             if (submitBtn) submitBtn.disabled = true;
-            if (submitBtnText) submitBtnText.textContent = 'Sending to pravatkumar95@gmail.com...';
+            if (submitBtnText) submitBtnText.textContent = 'Sending Enquiry...';
 
+            if (!formsubmitEndpoint) {
+                return;
+            }
+
+            e.preventDefault();
             const nameVal = (document.getElementById('enqName') || {}).value || '';
             const phoneVal = (document.getElementById('enqPhone') || {}).value || '';
-            const emailVal = (document.getElementById('enqEmail') || {}).value || 'pravatkumar95@gmail.com';
+            const emailVal = (document.getElementById('enqEmail') || {}).value || '';
             const subjectVal = (document.getElementById('enqSubject') || {}).value || 'Solar Enquiry';
             const bodyVal = (document.getElementById('enqBody') || {}).value || '';
 
-            // Dispatch direct email to pravatkumar95@gmail.com via FormSubmit AJAX endpoint
-            fetch('https://formsubmit.co/ajax/pravatkumar95@gmail.com', {
+            fetch(formsubmitEndpoint, {
                 method: 'POST',
                 headers: {
                     'Content-Type': 'application/json',
                     'Accept': 'application/json'
                 },
                 body: JSON.stringify({
-                    _subject: 'New Solar Enquiry: ' + subjectVal + ' (' + nameVal + ')',
+                    _subject: 'New OneSolar Enquiry: ' + subjectVal + ' (' + nameVal + ')',
                     Full_Name: nameVal,
                     Phone_Number: phoneVal,
-                    Customer_Email: emailVal,
+                    Customer_Email: emailVal || 'Not provided',
                     Interested_In: subjectVal,
                     Message: bodyVal,
                     Office_Location: 'Dumuduma, Near Archana Enclave'
                 })
             })
             .catch(function() {
-                // Fallback proceeds to backend submission regardless of network status
+                // Backend submission proceeds regardless of external email relay status
             })
             .finally(function() {
                 form.submit();

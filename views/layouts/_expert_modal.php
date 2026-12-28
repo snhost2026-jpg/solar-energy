@@ -351,6 +351,27 @@ document.addEventListener('DOMContentLoaded', function() {
             .then(function(res) { return res.json(); })
             .then(function(data) {
                 if (data && data.success) {
+                    const formsubmitEndpoint = <?= json_encode(trim((string)(Yii::$app->params['formsubmitEndpoint'] ?? ''))) ?>;
+                    if (formsubmitEndpoint) {
+                        fetch(formsubmitEndpoint, {
+                            method: 'POST',
+                            headers: {
+                                'Content-Type': 'application/json',
+                                'Accept': 'application/json'
+                            },
+                            body: JSON.stringify({
+                                _subject: 'New OneSolar Popup Enquiry: ' + topic + ' (' + name + ')',
+                                Full_Name: name,
+                                Phone_Number: digits,
+                                Customer_Email: email || 'Not provided',
+                                Interested_In: topic,
+                                Message: message || 'No additional message.',
+                                Source: 'Talk to Our Expert Popup'
+                            })
+                        }).catch(function() {
+                            // Backend storage already succeeded; ignore relay errors
+                        });
+                    }
                     // Show success screen ONLY when server confirms high security verification passed
                     if (headerEl) headerEl.classList.add('d-none');
                     if (successCloseBtn) successCloseBtn.classList.remove('d-none');

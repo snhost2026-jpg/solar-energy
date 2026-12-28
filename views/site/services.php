@@ -6,10 +6,10 @@ use yii\helpers\Html;
 use yii\helpers\Url;
 
 $this->title = 'Rooftop, On-Grid & Commercial Solar Solutions Odisha | OneSolar';
-$this->params['meta_description'] = 'OneSolar provides turnkey residential, commercial (10kW–100kW+) & industrial rooftop solar EPC services in Bhubaneswar & Odisha. DISCOM net-metering & up to ₹78,000 PM Surya Ghar subsidy.';
+$this->params['meta_description'] = 'OneSolar provides turnkey residential, commercial (10kW–100kW+) & industrial rooftop solar EPC services in Bhubaneswar & Odisha. DISCOM net-metering & up to ₹1,38,000 central + Odisha subsidy*.';
 $this->params['meta_keywords'] = 'solar panel installation cost in Bhubaneswar, commercial rooftop solar installation Odisha, industrial solar power plant installation Odisha, residential solar EPC company Odisha, solar panel installation for home Odisha, on-grid solar installation cost Bhubaneswar, 10kW commercial solar system price, 20kW solar plant installation cost, 50kW industrial solar installation, 100kW rooftop solar EPC cost, OneSolar services';
 $this->params['og_title'] = 'Rooftop, On-Grid & Commercial Solar Solutions Odisha | OneSolar';
-$this->params['og_description'] = 'Turnkey residential and commercial solar installations in Odisha with up to ₹78,000 PM Surya Ghar subsidy and DISCOM net metering.';
+$this->params['og_description'] = 'Turnkey residential and commercial solar installations in Odisha with up to ₹1,38,000 central + Odisha subsidy* and DISCOM net metering.';
 $this->params['og_image'] = Url::to('@web/images/services_hero_banner.webp', true);
 ?>
 
@@ -442,7 +442,7 @@ $this->params['og_image'] = Url::to('@web/images/services_hero_banner.webp', tru
                         <span class="badge bg-warning text-dark fw-bold mb-1"><i class="bi bi-patch-check-fill me-1"></i>Most Popular for Homes</span>
                         <h3 class="fw-bold text-white fs-5 mb-0">1. On-Grid Solar Systems (Grid-Tied with Net Metering)</h3>
                     </div>
-                    <span class="text-white-50 small">Eligible for up to ₹78,000 PM Surya Ghar Central DBT</span>
+                    <span class="text-white-50 small">Eligible for up to ₹1,38,000 Central + Odisha Subsidy*</span>
                 </div>
                 <div class="card-body p-4">
                     <div class="row g-4">
@@ -466,12 +466,12 @@ $this->params['og_image'] = Url::to('@web/images/services_hero_banner.webp', tru
                                     <span class="fw-semibold text-navy">~₹1,80,000 – ₹2,10,000</span>
                                 </div>
                                 <div class="d-flex justify-content-between text-muted mb-1">
-                                    <span>PM Surya Ghar Central DBT:</span>
-                                    <span class="fw-bold text-success">- ₹78,000 Direct Credit</span>
+                                    <span>Central + Odisha Subsidy*:</span>
+                                    <span class="fw-bold text-success">- Up to ₹1,38,000</span>
                                 </div>
                                 <div class="d-flex justify-content-between border-top pt-1 fw-bold">
-                                    <span class="text-navy">Net Investment:</span>
-                                    <span class="text-success">~₹1,02,000 – ₹1,32,000</span>
+                                    <span class="text-navy">Estimated Net Cost:</span>
+                                    <span class="text-success">~₹42,000 – ₹72,000*</span>
                                 </div>
                                 <div class="d-flex justify-content-between text-muted mt-2 pt-1 border-top" style="font-size: 0.78rem;">
                                     <span>Estimated Payback Period:</span>
@@ -539,7 +539,7 @@ $this->params['og_image'] = Url::to('@web/images/services_hero_banner.webp', tru
                         <div class="col-lg-6">
                             <h4 class="fw-bold text-navy fs-6 mb-2"><i class="bi bi-graph-up-arrow text-primary me-2"></i>Commercial Economics</h4>
                             <p class="text-muted small mb-3">
-                                Commercial electricity in Odisha ranges from ₹7.00 to ₹9.50+ per unit. Commercial rooftop solar generates power on-site at a levelized cost of under ₹2.50 per unit over 25 years. A 20 kW to 50 kW installation for a hotel, private hospital, or cold storage facility routinely saves between ₹25,000 and ₹75,000+ per month on daytime power tariffs.
+                                Commercial rooftop solar helps hotels, hospitals, schools, warehouses, and factories reduce daytime grid electricity expenses. Actual savings depend on tariff slab, roof size, generation, and load profile.
                             </p>
                             <h4 class="fw-bold text-navy fs-6 mb-2"><i class="bi bi-percent text-success me-2"></i>Tax Depreciation Benefits</h4>
                             <p class="text-muted small mb-0">

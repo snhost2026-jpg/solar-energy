@@ -71,6 +71,7 @@ if (isset($this->params['canonical'])) {
     $route = Yii::$app->controller ? Yii::$app->controller->route : 'site/index';
     $baseUrl = 'https://onesolar.in';
     $postParam = Yii::$app->request->get('post');
+    $productParam = Yii::$app->request->get('product');
 
     switch ($route) {
         case 'site/index':
@@ -80,7 +81,7 @@ if (isset($this->params['canonical'])) {
             $canonicalUrl = $baseUrl . '/about';
             break;
         case 'site/products':
-            $canonicalUrl = $baseUrl . '/products';
+            $canonicalUrl = $productParam ? $baseUrl . '/products/' . urlencode($productParam) : $baseUrl . '/products';
             break;
         case 'site/services':
             $canonicalUrl = $baseUrl . '/services';
@@ -89,7 +90,7 @@ if (isset($this->params['canonical'])) {
             $canonicalUrl = $baseUrl . '/contact';
             break;
         case 'site/blog':
-            $canonicalUrl = $postParam ? $baseUrl . '/blog?post=' . urlencode($postParam) : $baseUrl . '/blog';
+            $canonicalUrl = $postParam ? $baseUrl . '/blog/' . urlencode($postParam) : $baseUrl . '/blog';
             break;
         case 'site/privacy':
             $canonicalUrl = $baseUrl . '/privacy';
@@ -116,8 +117,8 @@ $this->registerLinkTag(
 );
 
 // Open Graph (OG) Meta Tags for WhatsApp, Facebook, LinkedIn sharing
-$ogTitle = $this->params['og_title'] ?? ($this->title ?: 'OneSolar | Solar Panel Installation & Rooftop Solar in Bhubaneswar, Odisha');
-$ogDesc = $this->params['og_description'] ?? ($this->params['meta_description'] ?? 'Rooftop solar installations with PM Surya Ghar Muft Bijli Yojana in Odisha. Get up to ₹78,000 Govt subsidy.');
+$ogTitle = $this->params['og_title'] ?? ($this->title ?: 'Rooftop Solar in Bhubaneswar | Up to ₹1,38,000 Subsidy');
+$ogDesc = $this->params['og_description'] ?? ($this->params['meta_description'] ?? 'Rooftop solar in Bhubaneswar with up to ₹1,38,000 central + Odisha state subsidy on eligible 3 kW+ homes. Free site survey and net metering help.');
 $ogImage = $this->params['og_image'] ?? Url::to('@web/images/hero_solar_house.webp', true);
 $ogImage = preg_replace('/^http:\/\//i', 'https://', $ogImage);
 $ogUrl = $this->params['og_url'] ?? $canonicalUrl;
@@ -148,7 +149,7 @@ if (empty($this->params['schema_jsonld'])) {
         '@context' => 'https://schema.org',
         '@graph' => [
             [
-                '@type' => 'SolarEnergyCompany',
+                '@type' => 'LocalBusiness',
                 '@id' => $homeUrl . '#organization',
                 'name' => 'OneSolar',
                 'legalName' => 'OneSolar Energy Solutions Odisha',
@@ -162,9 +163,8 @@ if (empty($this->params['schema_jsonld'])) {
                     'url' => $logoUrl,
                 ],
                 'image' => $heroImgUrl,
-                'description' => 'Premier rooftop solar installer in Bhubaneswar, Odisha. Authorized PM Surya Ghar Muft Bijli Yojana partner providing subsidies, on-grid, off-grid and commercial solar installations.',
+                'description' => 'Rooftop solar installer in Bhubaneswar, Odisha providing on-grid, hybrid, commercial solar installations and PM Surya Ghar subsidy assistance.',
                 'telephone' => '+91-86588-68780',
-                'email' => 'pravatkumar95@gmail.com',
                 'priceRange' => '₹₹',
                 'address' => [
                     '@type' => 'PostalAddress',
@@ -204,8 +204,8 @@ if (empty($this->params['schema_jsonld'])) {
                 '@type' => 'WebSite',
                 '@id' => $homeUrl . '#website',
                 'url' => $homeUrl,
-                'name' => 'Solar Energy',
-                'description' => 'PM Surya Ghar Muft Bijli Yojana & Rooftop Solar in Odisha',
+                'name' => 'OneSolar',
+                'description' => 'Rooftop Solar & PM Surya Ghar Subsidy Assistance in Odisha',
                 'publisher' => [
                     '@id' => $homeUrl . '#organization',
                 ],

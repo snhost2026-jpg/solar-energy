@@ -13,32 +13,33 @@ $posts = [
         'category' => 'Cost & Pricing',
         'read_time' => '5 Min Read',
         'date' => 'November 2026',
-        'author' => 'Rajesh Sharma',
-        'author_role' => 'Senior Solar Policy Advisor',
-        'author_img' => '@web/images/user_rohit.webp',
+        'author' => 'OneSolar Team',
+        'author_role' => 'OneSolar Editorial & Engineering Team',
+        'author_img' => '@web/images/logo.png',
         'image' => '@web/images/solar_panels.webp',
-        'title' => 'How Much Does Solar Panel Installation Cost in Odisha? (2026 Price Guide)',
-        'tags' => 'solar panel cost Odisha, 1kW solar price Bhubaneswar, 2kW solar system cost, 3kW solar panel price with subsidy, 5kW solar installation cost, solar payback period Odisha, rooftop solar price per watt',
-        'excerpt' => 'Complete breakdown of 1kW, 2kW, 3kW, and 5kW rooftop solar installation costs in Odisha before and after PM Surya Ghar DBT subsidies.',
+        'title' => 'Solar Panel Cost in Bhubaneswar: 1kW to 5kW Prices',
+        'tags' => 'solar panel installation cost in Bhubaneswar, solar panel cost Odisha, 1kW solar price Bhubaneswar, 2kW solar system cost, 3kW solar price in Odisha after subsidy, 5kW solar installation cost, solar payback period Odisha, rooftop solar price per watt',
+        'excerpt' => 'Compare rooftop solar prices before and after subsidy, and check your payback period.',
         'takeaways' => [
-            'A 1 kW rooftop solar system costs ~₹60,000–₹70,000 before subsidy; with ₹30,000 DBT subsidy, your net cost is only ~₹30,000–₹40,000.',
-            'A 3 kW rooftop solar system costs ~₹1,80,000–₹2,00,000 before subsidy; with ₹78,000 Central subsidy, your net cost is ~₹1,02,000–₹1,22,000.',
-            'Typical payback period is 3.5 to 4.5 years, followed by 20+ years of virtually free solar power.',
+            'A 1 kW rooftop solar system costs ~₹60,000–₹70,000 before subsidy; with up to ₹55,000 central + Odisha state subsidy*, net cost can drop significantly.',
+            'A 3 kW rooftop solar system costs ~₹1,80,000–₹2,00,000 before subsidy; with up to ₹1,38,000 central + Odisha state subsidy* (₹78k central + ₹60k state), net cost can start around ₹42,000–₹62,000.',
+            'Estimated payback is around 3 to 4.5 years depending on tariff, generation, and subsidy eligibility.',
         ],
         'sections' => [
             [
                 'heading' => 'Rooftop Solar Cost Breakdown by System Capacity',
-                'body' => 'Rooftop solar costs in Bhubaneswar and Odisha depend on panel wattage (monocrystalline vs bifacial), inverter technology (on-grid string vs hybrid MPPT), and galvanized mounting structures. Here is the realistic cost overview:
+                'body' => 'Rooftop solar costs in Bhubaneswar and Odisha depend on panel wattage (monocrystalline vs bifacial), inverter technology (on-grid string vs hybrid MPPT), and galvanized mounting structures. Indicative residential estimates before and after combined central + Odisha state subsidy*:
                 <ul>
-                    <li><strong>1 kW System (Produces ~4–5 units/day):</strong> Gross cost: ₹60,000–₹70,000. PM Surya Ghar subsidy: ₹30,000. <strong>Net Cost: ~₹35,000.</strong></li>
-                    <li><strong>2 kW System (Produces ~8–10 units/day):</strong> Gross cost: ₹1,20,000–₹1,35,000. PM Surya Ghar subsidy: ₹60,000. <strong>Net Cost: ~₹65,000.</strong></li>
-                    <li><strong>3 kW System (Produces ~12–15 units/day):</strong> Gross cost: ₹1,80,000–₹2,00,000. PM Surya Ghar subsidy: ₹78,000. <strong>Net Cost: ~₹1,10,000.</strong></li>
-                    <li><strong>5 kW System (Produces ~20–25 units/day):</strong> Gross cost: ₹2,80,000–₹3,20,000. PM Surya Ghar subsidy: ₹78,000. <strong>Net Cost: ~₹2,15,000.</strong></li>
-                </ul>',
+                    <li><strong>1 kW System (~4–5 units/day):</strong> Gross cost: ₹60,000–₹70,000. Subsidy up to ₹55,000 (₹30k central + ₹25k state*).</li>
+                    <li><strong>2 kW System (~8–10 units/day):</strong> Gross cost: ₹1,20,000–₹1,35,000. Subsidy up to ₹1,10,000 (₹60k central + ₹50k state*).</li>
+                    <li><strong>3 kW System (~12–15 units/day):</strong> Gross cost: ₹1,80,000–₹2,00,000. Subsidy up to ₹1,38,000 (₹78k central + ₹60k state*).</li>
+                    <li><strong>5 kW System (~20–25 units/day):</strong> Gross cost: ₹2,80,000–₹3,20,000. Subsidy up to ₹1,38,000 (capped at 3 kW+ slab*).</li>
+                </ul>
+                <p class="small text-muted mb-0"><em>*State top-up applies to eligible residential households only; verify active Odisha scheme status before applying.</em></p>',
             ],
             [
                 'heading' => 'What Factors Influence the Final Price?',
-                'body' => 'The total project cost includes Tier-1 ALMM modules, high-efficiency grid-tied inverters, DISCOM net-metering application charges, earthing rods, lightning arresters, and 5 years of free comprehensive maintenance when working with an authorized installer like Solar Energy.',
+                'body' => 'The total project cost includes Tier-1 ALMM modules, high-efficiency grid-tied inverters, DISCOM net-metering application charges, earthing rods, lightning arresters, and installation & after-sales support from OneSolar.',
             ],
             [
                 'heading' => 'Return on Investment (ROI) & Payback Period',
@@ -51,9 +52,9 @@ $posts = [
         'category' => 'Solar Benefits',
         'read_time' => '4 Min Read',
         'date' => 'November 2026',
-        'author' => 'Ananya Verma',
-        'author_role' => 'Chief Solar Design Engineer',
-        'author_img' => '@web/images/user_anjali.webp',
+        'author' => 'OneSolar Team',
+        'author_role' => 'OneSolar Editorial & Engineering Team',
+        'author_img' => '@web/images/logo.png',
         'image' => '@web/images/why_solar_house.webp',
         'title' => '7 Major Benefits of Installing Rooftop Solar Panels for Homes & Businesses',
         'tags' => 'benefits of solar panels, save electricity bill Odisha, rooftop solar advantages, solar net metering savings, green energy home, increase property value solar',
@@ -83,9 +84,9 @@ $posts = [
         'category' => 'Solar Technology',
         'read_time' => '5 Min Read',
         'date' => 'October 2026',
-        'author' => 'Ananya Verma',
-        'author_role' => 'Chief Solar Design Engineer',
-        'author_img' => '@web/images/user_anjali.webp',
+        'author' => 'OneSolar Team',
+        'author_role' => 'OneSolar Editorial & Engineering Team',
+        'author_img' => '@web/images/logo.png',
         'image' => '@web/images/services_hybrid_solar.webp',
         'title' => 'On-Grid vs. Off-Grid vs. Hybrid Solar: Which One Suits Your Home?',
         'tags' => 'on-grid vs off-grid solar, hybrid solar system price, grid-tied inverter benefits, battery backup solar Odisha, which solar system is best, DISCOM net metering',
@@ -119,9 +120,9 @@ $posts = [
         'category' => 'Generation & Sizing',
         'read_time' => '4 Min Read',
         'date' => 'October 2026',
-        'author' => 'Suresh Nair',
-        'author_role' => 'Head of O&M Services',
-        'author_img' => '@web/images/user_suresh.webp',
+        'author' => 'OneSolar Team',
+        'author_role' => 'OneSolar Editorial & Engineering Team',
+        'author_img' => '@web/images/logo.png',
         'image' => '@web/images/hero_solar_house.webp',
         'title' => 'How Much Electricity Can a 5kW Solar System Generate Daily & Monthly?',
         'tags' => '5kW solar generation per day, how many units 5kW solar produces, 5kW solar power output, appliances run on 5kW solar, 5kW rooftop solar Odisha, 5kW solar units per month',
@@ -157,9 +158,9 @@ $posts = [
         'category' => 'Maintenance & Care',
         'read_time' => '4 Min Read',
         'date' => 'September 2026',
-        'author' => 'Suresh Nair',
-        'author_role' => 'Head of O&M Services',
-        'author_img' => '@web/images/user_suresh.webp',
+        'author' => 'OneSolar Team',
+        'author_role' => 'OneSolar Editorial & Engineering Team',
+        'author_img' => '@web/images/logo.png',
         'image' => '@web/images/about_who_we_are.webp',
         'title' => 'Solar Panel Maintenance & Cleaning: Complete Step-by-Step Guide',
         'tags' => 'solar panel cleaning guide, solar maintenance tips, how to clean solar panels, solar dust loss, rooftop solar maintenance cost, solar inverter maintenance',
@@ -189,31 +190,32 @@ $posts = [
         'category' => 'Government Scheme',
         'read_time' => '5 Min Read',
         'date' => 'October 2026',
-        'author' => 'Rajesh Sharma',
-        'author_role' => 'Senior Solar Policy Advisor',
-        'author_img' => '@web/images/user_rohit.webp',
+        'author' => 'OneSolar Team',
+        'author_role' => 'OneSolar Editorial & Engineering Team',
+        'author_img' => '@web/images/logo.png',
         'image' => '@web/images/hero_solar_house.webp',
-        'title' => 'Government Solar Subsidies in India: PM Surya Ghar Yojana Odisha Guide',
-        'tags' => 'PM Surya Ghar Yojana Odisha, 78000 solar subsidy application, national solar portal registration, TPCODL solar net metering, free electricity scheme Odisha, DBT subsidy timeline',
-        'excerpt' => 'Learn the step-by-step documentation, eligibility criteria, and Direct Benefit Transfer (DBT) disbursement process for up to ₹78,000 subsidy.',
+        'title' => 'PM Surya Ghar Subsidy Odisha: Up to ₹1,38,000',
+        'tags' => 'PM Surya Ghar subsidy Odisha, Odisha state solar subsidy, 1,38,000 solar subsidy Odisha, solar loan for PM Surya Ghar, national solar portal registration, TPCODL solar net metering, DBT subsidy timeline',
+        'excerpt' => 'See central and Odisha subsidy by system size, documents needed and how to apply.',
         'takeaways' => [
-            'Central subsidy of ₹30,000 for 1 kW, ₹60,000 for 2 kW, and ₹78,000 for 3 kW+ rooftop systems.',
-            'Up to 300 units of free electricity every month for eligible residential households.',
-            'Subsidy is credited directly to your bank account via DBT within 30 days of net-meter commissioning.',
+            '1 kW: ₹30,000 central + ₹25,000 Odisha state = up to ₹55,000 total subsidy*.',
+            '2 kW: ₹60,000 central + ₹50,000 Odisha state = up to ₹1,10,000 total subsidy*.',
+            '3 kW and above: ₹78,000 central + ₹60,000 Odisha state = up to ₹1,38,000 total subsidy*.',
         ],
         'sections' => [
             [
                 'heading' => 'What is PM Surya Ghar: Muft Bijli Yojana?',
-                'body' => 'PM Surya Ghar: Muft Bijli Yojana is the Government of India’s flagship residential rooftop solar programme aimed at powering 1 crore Indian households with clean solar energy. By generating your own electricity on your roof, your household can save up to ₹15,000–₹25,000 annually on electricity bills while selling surplus power back to the grid.',
+                'body' => 'PM Surya Ghar: Muft Bijli Yojana is the Government of India’s flagship residential rooftop solar programme aimed at powering 1 crore Indian households with clean solar energy. By generating your own electricity on your roof, eligible households can significantly reduce annual electricity bills while exporting surplus power back to the grid.',
             ],
             [
-                'heading' => 'Subsidy Slab Breakdown by System Capacity',
-                'body' => 'Under the scheme, the central financial assistance is structured based on your average monthly electricity consumption and rooftop capacity:
+                'heading' => 'Central + Odisha State Subsidy Breakdown by System Size',
+                'body' => 'For eligible residential households in Odisha, central and state subsidies combine by installed system capacity:
                 <ul>
-                    <li><strong>1 kW Rooftop System (0–150 units/month):</strong> ₹30,000 Central Subsidy</li>
-                    <li><strong>2 kW Rooftop System (150–300 units/month):</strong> ₹60,000 Central Subsidy</li>
-                    <li><strong>3 kW or Higher System (Above 300 units/month):</strong> ₹78,000 Central Subsidy directly into your bank account.</li>
-                </ul>',
+                    <li><strong>1 kW Rooftop System:</strong> ₹30,000 Central + ₹25,000 Odisha State = <strong>Up to ₹55,000*</strong></li>
+                    <li><strong>2 kW Rooftop System:</strong> ₹60,000 Central + ₹50,000 Odisha State = <strong>Up to ₹1,10,000*</strong></li>
+                    <li><strong>3 kW &amp; Above:</strong> ₹78,000 Central + ₹60,000 Odisha State = <strong>Up to ₹1,38,000*</strong></li>
+                </ul>
+                <p class="small text-muted mb-0"><em>*The Odisha state top-up is listed as running until 2026–27; confirm active status and eligibility at the time of application. Verify central rules at pmsuryaghar.gov.in.</em></p>',
             ],
             [
                 'heading' => 'Documents Required for Fast Approval in Odisha',
@@ -232,12 +234,12 @@ $posts = [
         'category' => 'Buyer Guide',
         'read_time' => '4 Min Read',
         'date' => 'November 2026',
-        'author' => 'Ananya Verma',
-        'author_role' => 'Chief Solar Design Engineer',
-        'author_img' => '@web/images/user_anjali.webp',
+        'author' => 'OneSolar Team',
+        'author_role' => 'OneSolar Editorial & Engineering Team',
+        'author_img' => '@web/images/logo.png',
         'image' => '@web/images/services_hybrid_solar.webp',
         'title' => 'How to Choose the Right Solar System for Your Home: 5-Step Sizing Guide',
-        'tags' => 'how to choose solar system for home, solar system sizing calculator, 1kW vs 2kW vs 3kW solar, shadow free roof area required for solar, calculate monthly electricity units solar',
+        'tags' => 'how to choose solar system for home, 1kW vs 2kW vs 3kW solar, shadow free roof area required for solar, calculate monthly electricity units solar',
         'excerpt' => 'Step-by-step checklist to calculate sanctioned load, assess shadow-free roof area, select Tier-1 monocrystalline panels, and choose inverters.',
         'takeaways' => [
             'Divide your average monthly bill units by 120 to find your ideal kW solar system size.',
@@ -264,9 +266,9 @@ $posts = [
         'category' => 'EV & Agriculture',
         'read_time' => '4 Min Read',
         'date' => 'August 2026',
-        'author' => 'Suresh Nair',
-        'author_role' => 'Head of O&M Services',
-        'author_img' => '@web/images/user_suresh.webp',
+        'author' => 'OneSolar Team',
+        'author_role' => 'OneSolar Editorial & Engineering Team',
+        'author_img' => '@web/images/logo.png',
         'image' => '@web/images/services_water_pump.webp',
         'title' => 'Solar Water Pumps for Agriculture: Eliminating Diesel & Grid Delays',
         'tags' => 'solar water pump Odisha, PM KUSUM solar pump subsidy, 3HP solar pump price, 5HP agricultural solar pump, solar irrigation system, zero diesel farming',
@@ -292,12 +294,12 @@ $posts = [
         'category' => 'EV & Agriculture',
         'read_time' => '4 Min Read',
         'date' => 'August 2026',
-        'author' => 'Ananya Verma',
-        'author_role' => 'Chief Solar Design Engineer',
-        'author_img' => '@web/images/user_anjali.webp',
+        'author' => 'OneSolar Team',
+        'author_role' => 'OneSolar Editorial & Engineering Team',
+        'author_img' => '@web/images/logo.png',
         'image' => '@web/images/services_ev_charging.webp',
         'title' => 'Charging Your Electric Vehicle with Home Rooftop Solar: Cost & Setup',
-        'tags' => 'solar EV charging station home, charge electric car with solar panels, solar carport cost, 3kW solar for EV charging, zero cost EV driving, rooftop solar electric vehicle',
+        'tags' => 'solar EV charging station home, charge electric car with solar panels, solar carport cost, 3kW solar for EV charging, charge your EV with solar, rooftop solar electric vehicle',
         'excerpt' => 'See how pairing a 3 kW to 5 kW rooftop solar carport with a home AC wallbox charger lets you drive your EV at virtually zero fuel cost.',
         'takeaways' => [
             'Adding 2 kW of dedicated rooftop capacity generates ~8–10 units daily—enough for 50–65 km of daily electric car driving.',
@@ -317,13 +319,13 @@ $posts = [
     ],
 ];
 
-$requestedSlug = Yii::$app->request->get('post', '');
+$requestedSlug = $postSlug ?? Yii::$app->request->get('post', '');
 $activePost = ($requestedSlug && isset($posts[$requestedSlug])) ? $posts[$requestedSlug] : null;
 
 if ($activePost) {
-    $this->title = $activePost['title'] . ' | OneSolar Blog';
+    $this->title = $activePost['title'];
     $this->params['meta_description'] = $activePost['excerpt'];
-    $this->params['meta_keywords'] = $activePost['tags'] ?? 'solar energy guide, PM Surya Ghar Odisha, rooftop solar insights, solar panel cost Bhubaneswar';
+    $this->params['meta_keywords'] = $activePost['tags'] ?? 'PM Surya Ghar Odisha, rooftop solar insights, solar panel cost Bhubaneswar';
     $this->params['og_type'] = 'article';
     $this->params['og_title'] = $activePost['title'];
     $this->params['og_description'] = $activePost['excerpt'];
@@ -331,34 +333,45 @@ if ($activePost) {
     $postImg = !empty($activePost['image']) ? preg_replace('/^http:\/\//i', 'https://', Url::to($activePost['image'], true)) : '';
     $this->params['og_image'] = $postImg;
     
-    $postUrl = preg_replace('/^http:\/\//i', 'https://', Url::to(['/site/blog', 'post' => $activePost['slug']], true));
+    $postUrl = 'https://onesolar.in/blog/' . $activePost['slug'];
     $this->params['canonical'] = $postUrl;
 
-    // Google Article / BlogPosting Schema.org JSON-LD
+    // Google Article / BlogPosting + BreadcrumbList Schema.org JSON-LD
     $this->params['schema_jsonld'] = [
         '@context' => 'https://schema.org',
-        '@type' => 'BlogPosting',
-        'headline' => $activePost['title'],
-        'description' => $activePost['excerpt'],
-        'image' => $postImg,
-        'datePublished' => '2026-09-01T00:00:00+05:30',
-        'dateModified' => '2026-11-16T00:00:00+05:30',
-        'author' => [
-            '@type' => 'Person',
-            'name' => $activePost['author'],
-            'jobTitle' => $activePost['author_role'],
-        ],
-        'publisher' => [
-            '@type' => 'Organization',
-            'name' => 'OneSolar',
-            'logo' => [
-                '@type' => 'ImageObject',
-                'url' => preg_replace('/^http:\/\//i', 'https://', Url::to('@web/images/logo.png', true)),
+        '@graph' => [
+            [
+                '@type' => 'BlogPosting',
+                'headline' => $activePost['title'],
+                'description' => $activePost['excerpt'],
+                'image' => $postImg,
+                'datePublished' => '2026-09-01T00:00:00+05:30',
+                'dateModified' => '2026-12-28T00:00:00+05:30',
+                'author' => [
+                    '@type' => 'Organization',
+                    'name' => $activePost['author'],
+                ],
+                'publisher' => [
+                    '@type' => 'Organization',
+                    'name' => 'OneSolar',
+                    'logo' => [
+                        '@type' => 'ImageObject',
+                        'url' => preg_replace('/^http:\/\//i', 'https://', Url::to('@web/images/logo.png', true)),
+                    ],
+                ],
+                'mainEntityOfPage' => [
+                    '@type' => 'WebPage',
+                    '@id' => $postUrl,
+                ],
             ],
-        ],
-        'mainEntityOfPage' => [
-            '@type' => 'WebPage',
-            '@id' => $postUrl,
+            [
+                '@type' => 'BreadcrumbList',
+                'itemListElement' => [
+                    ['@type' => 'ListItem', 'position' => 1, 'name' => 'Home', 'item' => 'https://onesolar.in/'],
+                    ['@type' => 'ListItem', 'position' => 2, 'name' => 'Solar Guides', 'item' => 'https://onesolar.in/blog'],
+                    ['@type' => 'ListItem', 'position' => 3, 'name' => $activePost['title'], 'item' => $postUrl],
+                ],
+            ],
         ],
     ];
 } else {
@@ -467,7 +480,7 @@ if ($activePost) {
                                 <span>Book Free Survey</span>
                                 <i class="bi bi-arrow-right ms-1"></i>
                             </a>
-                            <a href="https://wa.me/918658868780?text=<?= rawurlencode('Hello Solar Energy team, I read your article: ' . $activePost['title'] . '. I would like to consult about rooftop solar.') ?>" target="_blank" rel="noopener noreferrer" class="btn btn-success fw-bold d-inline-flex align-items-center gap-2">
+                            <a href="https://wa.me/918658868780?text=<?= rawurlencode('Hello OneSolar team, I read your article: ' . $activePost['title'] . '. I would like to consult about rooftop solar.') ?>" target="_blank" rel="noopener noreferrer" class="btn btn-success fw-bold d-inline-flex align-items-center gap-2">
                                 <i class="bi bi-whatsapp"></i>
                                 <span>WhatsApp Expert</span>
                             </a>
@@ -484,19 +497,19 @@ if ($activePost) {
                                 <i class="bi bi-cash-stack fs-3"></i>
                             </div>
                             <h3 class="h5 fw-bold text-navy mb-2">PM Surya Ghar Subsidy</h3>
-                            <p class="small text-muted mb-3">Claim direct bank transfer subsidy for residential rooftop solar:</p>
+                            <p class="small text-muted mb-3">Central + Odisha state subsidy totals for eligible residential homes*:</p>
                             <div class="d-flex flex-column gap-2 mb-3 text-start small">
                                 <div class="d-flex justify-content-between p-2 rounded bg-white border">
                                     <span class="fw-semibold text-navy">1 kW Rooftop Solar</span>
-                                    <span class="fw-bold text-orange">₹30,000</span>
+                                    <span class="fw-bold text-orange">Up to ₹55,000</span>
                                 </div>
                                 <div class="d-flex justify-content-between p-2 rounded bg-white border">
                                     <span class="fw-semibold text-navy">2 kW Rooftop Solar</span>
-                                    <span class="fw-bold text-orange">₹60,000</span>
+                                    <span class="fw-bold text-orange">Up to ₹1,10,000</span>
                                 </div>
                                 <div class="d-flex justify-content-between p-2 rounded bg-white border">
                                     <span class="fw-semibold text-navy">3 kW+ Rooftop Solar</span>
-                                    <span class="fw-bold text-orange">₹78,000</span>
+                                    <span class="fw-bold text-orange">Up to ₹1,38,000</span>
                                 </div>
                             </div>
                             <a href="<?= Url::to(['/site/contact', 'topic' => 'PM Surya Ghar Rooftop Solar Subsidy']) ?>" class="btn btn-orange-hero w-100 justify-content-center">

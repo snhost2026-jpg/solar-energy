@@ -16,16 +16,17 @@ $validSlugs = [
     'solar-street-lights',
 ];
 
-$initialProduct = Yii::$app->request->get('product', 'solar-panels');
+$initialProduct = $initialProductSlug ?? Yii::$app->request->get('product', 'solar-panels');
 if (!in_array($initialProduct, $validSlugs, true)) {
     $initialProduct = 'solar-panels';
 }
+$isCategoryPage = $isCategoryPage ?? false;
 
 $productSeo = [
     'solar-panels' => [
         'title' => 'High-Efficiency Solar Panels in Bhubaneswar | Monocrystalline Panels Odisha',
         'desc' => 'Buy Tier-1 monocrystalline & bifacial solar panels in Bhubaneswar, Odisha. High daily power generation, weather-resistant build & 25-year warranty.',
-        'keywords' => 'solar panels Bhubaneswar, monocrystalline solar panels Odisha, bifacial solar panel price, 550W solar module price, residential rooftop panels, DCR solar panel PM Surya Ghar, solar energy Dumuduma',
+        'keywords' => 'solar panels Bhubaneswar, monocrystalline solar panels Odisha, bifacial solar panel price, 550W solar module price, residential rooftop panels, DCR solar panel PM Surya Ghar, OneSolar Dumuduma',
     ],
     'solar-inverters' => [
         'title' => 'Smart Solar Inverters in Odisha | On-Grid & Hybrid Inverters | OneSolar',
@@ -74,6 +75,20 @@ if ($curSeo) {
     $this->params['meta_description'] = 'Buy certified Tier-1 Monocrystalline Solar Panels, MPPT Inverters, Lithium Batteries & Solar Water Pumps in Bhubaneswar, Odisha from OneSolar.';
     $this->params['meta_keywords'] = 'rooftop solar dealers in Bhubaneswar, solar panel price per watt Odisha, monocrystalline solar panels, solar inverter price Odisha, lithium solar battery Bhubaneswar, OneSolar products';
 }
+
+$this->params['canonical'] = $isCategoryPage
+    ? 'https://onesolar.in/products/' . $initialProduct
+    : 'https://onesolar.in/products';
+
+$this->params['schema_jsonld'] = [
+    '@context' => 'https://schema.org',
+    '@type' => 'BreadcrumbList',
+    'itemListElement' => array_values(array_filter([
+        ['@type' => 'ListItem', 'position' => 1, 'name' => 'Home', 'item' => 'https://onesolar.in/'],
+        ['@type' => 'ListItem', 'position' => 2, 'name' => 'Products', 'item' => 'https://onesolar.in/products'],
+        $isCategoryPage ? ['@type' => 'ListItem', 'position' => 3, 'name' => ucwords(str_replace('-', ' ', $initialProduct)), 'item' => 'https://onesolar.in/products/' . $initialProduct] : null,
+    ])),
+];
 
 $this->params['og_title'] = $this->title;
 $this->params['og_description'] = $this->params['meta_description'];
