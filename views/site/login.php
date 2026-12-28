@@ -10,7 +10,7 @@ use yii\bootstrap5\ActiveForm;
 use yii\bootstrap5\Html;
 use yii\helpers\Url;
 
-$this->title = 'Admin Portal Login - Solar Energy';
+$this->title = 'Admin Portal Login - OneSolar';
 $this->params['breadcrumbs'][] = $this->title;
 
 // Prevent search engine indexing and caching of admin login
@@ -31,7 +31,7 @@ $labelOptions = ['class' => 'form-label fw-bold text-navy small mb-1'];
                  style="background: linear-gradient(135deg, #0a1128 0%, #1c2d5a 100%);">
                 <div>
                     <a href="<?= Yii::$app->homeUrl ?>" class="d-inline-flex align-items-center gap-2 text-decoration-none">
-                        <img src="<?= Url::to('@web/images/logo.png') ?>" alt="Solar Energy" height="42" class="solar-logo-img">
+                        <img src="<?= Url::to('@web/images/logo.png') ?>" alt="OneSolar" height="42" class="solar-logo-img">
                         <div class="solar-brand-text">
                             <span class="brand-solar text-white">Solar</span>
                             <span class="brand-energy" style="color: #f97316;">Energy</span>
@@ -63,7 +63,7 @@ $labelOptions = ['class' => 'form-label fw-bold text-navy small mb-1'];
                     <!-- Mobile Brand Logo -->
                     <div class="d-md-none mb-3">
                         <a href="<?= Yii::$app->homeUrl ?>" class="d-inline-flex align-items-center gap-2 text-decoration-none">
-                            <img src="<?= Url::to('@web/images/logo.png') ?>" alt="Solar Energy" height="34" class="solar-logo-img">
+                            <img src="<?= Url::to('@web/images/logo.png') ?>" alt="OneSolar" height="34" class="solar-logo-img">
                             <div class="solar-brand-text">
                                 <span class="brand-solar text-navy">Solar</span>
                                 <span class="brand-energy" style="color: #f97316;">Energy</span>
@@ -75,7 +75,7 @@ $labelOptions = ['class' => 'form-label fw-bold text-navy small mb-1'];
                         <i class="bi bi-person-lock"></i>
                     </div>
                     <h3 class="fw-bold text-navy mb-1" style="font-size: 1.45rem;">Sign In to Continue</h3>
-                    <p class="text-muted small mb-0">Authorized Solar Energy administrator credentials required.</p>
+                    <p class="text-muted small mb-0">Authorized OneSolar administrator credentials required.</p>
                 </div>
 
                 <?php $form = ActiveForm::begin([

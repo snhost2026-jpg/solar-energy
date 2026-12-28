@@ -11,7 +11,7 @@ if ($controllerId === 'site' && in_array($actionId, ['admin', 'login', 'update-i
     return;
 }
 
-$whatsappUrl = Yii::$app->params['whatsappUrl'] ?? (Yii::$app->params['socials']['whatsapp'] ?? 'https://wa.me/918658868780?text=Hello%21+I+am+interested+in+Solar+Energy+solutions.');
+$whatsappUrl = Yii::$app->params['whatsappUrl'] ?? (Yii::$app->params['socials']['whatsapp'] ?? 'https://wa.me/918658868780?text=Hello%21+I+am+interested+in+OneSolar+rooftop+solar+solutions.');
 ?>
 
 <!-- Floating WhatsApp Quick-Chat Widget -->
@@ -20,8 +20,8 @@ $whatsappUrl = Yii::$app->params['whatsappUrl'] ?? (Yii::$app->params['socials']
        target="_blank"
        rel="noopener noreferrer"
        class="floating-whatsapp-link"
-       aria-label="Chat with Solar Energy on WhatsApp"
-       title="Chat with Solar Energy on WhatsApp">
+       aria-label="Chat with OneSolar on WhatsApp"
+       title="Chat with OneSolar on WhatsApp">
         
         <div class="whatsapp-pill shadow-sm">
             <span class="whatsapp-online-dot"></span>

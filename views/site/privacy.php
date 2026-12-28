@@ -84,7 +84,7 @@ $this->params['meta_keywords'] = 'OneSolar Privacy Policy, Customer Data Protect
                             Introduction &amp; Scope
                         </h3>
                         <p class="text-secondary leading-relaxed mb-3">
-                            Welcome to <strong>Solar Energy</strong> ("we," "our," or "us"). We provide residential, commercial, and agricultural renewable energy solutions, including rooftop solar installations under the <strong>PM Surya Ghar Muft Bijli Yojana</strong>, solar inverters, solar batteries, solar water heating, and solar water pumps.
+                            Welcome to <strong>OneSolar</strong> ("we," "our," or "us"). We provide residential, commercial, and agricultural renewable energy solutions, including rooftop solar installations under the <strong>PM Surya Ghar Muft Bijli Yojana</strong>, solar inverters, solar batteries, solar water heating, and solar water pumps.
                         </p>
                         <p class="text-secondary leading-relaxed mb-0">
                             This Privacy Policy describes how we collect, store, use, and protect your personal data when you browse our website, fill out inquiry forms, or interact with our solar consultation services. By using our website or providing your details, you agree to the practices outlined in this policy.
@@ -216,14 +216,10 @@ $this->params['meta_keywords'] = 'OneSolar Privacy Policy, Customer Data Protect
                         <div class="p-3 bg-light rounded-4 border">
                             <div class="row g-3">
                                 <div class="col-md-6">
-                                    <div class="fw-bold text-navy mb-1"><i class="bi bi-envelope-fill text-orange me-2"></i>Email Support</div>
-                                    <a href="mailto:pravatkumar95@gmail.com" class="text-decoration-none fw-semibold text-primary">pravatkumar95@gmail.com</a>
-                                </div>
-                                <div class="col-md-6">
                                     <div class="fw-bold text-navy mb-1"><i class="bi bi-telephone-fill text-orange me-2"></i>Helpline</div>
                                     <a href="tel:8658868780" class="text-decoration-none fw-semibold text-primary">+91 86588 68780</a>
                                 </div>
-                                <div class="col-12">
+                                <div class="col-md-6">
                                     <div class="fw-bold text-navy mb-1"><i class="bi bi-geo-alt-fill text-orange me-2"></i>Office Address</div>
                                     <div class="text-muted small">Dumuduma, Near Archana Enclave, Bhubaneswar, Odisha, India</div>
                                 </div>

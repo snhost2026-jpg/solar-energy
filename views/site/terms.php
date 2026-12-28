@@ -87,7 +87,7 @@ $this->params['meta_keywords'] = 'OneSolar Terms and Conditions, Solar Installat
                             By accessing or browsing this website, requesting a consultation, or submitting inquiries via our "Talk to Our Expert" or contact forms, you acknowledge that you have read, understood, and agreed to be bound by these Terms &amp; Conditions.
                         </p>
                         <p class="text-secondary leading-relaxed mb-0">
-                            If you do not agree with any part of these terms, please refrain from using our online inquiry services. These terms apply to all visitors, customers, and individuals seeking solar engineering consultations through <strong>Solar Energy</strong>.
+                            If you do not agree with any part of these terms, please refrain from using our online inquiry services. These terms apply to all visitors, customers, and individuals seeking solar engineering consultations through <strong>OneSolar</strong>.
                         </p>
                     </div>
 
@@ -123,7 +123,7 @@ $this->params['meta_keywords'] = 'OneSolar Terms and Conditions, Solar Installat
                                 <div>
                                     <strong class="text-navy">Government Subsidy Disclaimer:</strong>
                                     <p class="small text-muted mb-0">
-                                        Central government subsidies under PM Surya Ghar Muft Bijli Yojana (up to ₹78,000 for residential systems) and state subsidies are administered directly by the Ministry of New and Renewable Energy (MNRE) and the respective state DISCOM.
+                                        Central government subsidies (up to ₹78,000) and Odisha state top-up subsidies (up to ₹60,000, total up to ₹1,38,000 for eligible 3 kW+ residential systems) under PM Surya Ghar Muft Bijli Yojana are administered by MNRE and the respective state agencies/DISCOMs. State scheme availability should be verified at the time of application.
                                     </p>
                                 </div>
                             </div>
@@ -200,7 +200,7 @@ $this->params['meta_keywords'] = 'OneSolar Terms and Conditions, Solar Installat
                             Limitation of Liability
                         </h3>
                         <p class="text-secondary leading-relaxed mb-0">
-                            To the maximum extent permitted under applicable law, <strong>Solar Energy</strong> shall not be liable for indirect, incidental, or consequential damages resulting from electricity grid outages, delay in DISCOM net-meter installation, or changes in government renewable energy policies.
+                            To the maximum extent permitted under applicable law, <strong>OneSolar</strong> shall not be liable for indirect, incidental, or consequential damages resulting from electricity grid outages, delay in DISCOM net-meter installation, or changes in government renewable energy policies.
                         </p>
                     </div>
 
@@ -219,7 +219,7 @@ $this->params['meta_keywords'] = 'OneSolar Terms and Conditions, Solar Installat
                         <div class="p-3 bg-light rounded-4 border">
                             <div class="fw-bold text-navy mb-1"><i class="bi bi-question-circle-fill text-orange me-2"></i>Legal Inquiries</div>
                             <div class="text-secondary small">
-                                For any contractual or legal queries, write to us at <a href="mailto:pravatkumar95@gmail.com" class="fw-bold text-primary">pravatkumar95@gmail.com</a> or reach out at Dumuduma, Near Archana Enclave.
+                                For any contractual or legal queries, call us at <a href="tel:8658868780" class="fw-bold text-primary">+91 86588 68780</a> or reach out at Dumuduma, Near Archana Enclave.
                             </div>
                         </div>
                     </div>

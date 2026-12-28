@@ -103,10 +103,6 @@ $facebookUrl = $socials['facebook'] ?? 'https://www.facebook.com/profile.php?id=
                             +91 86588 68780 <span class="badge bg-success text-white ms-1" style="font-size: 0.68rem;">WhatsApp</span>
                         </a>
                     </li>
-                    <li class="d-flex align-items-center gap-2">
-                        <i class="bi bi-envelope text-white fs-5"></i>
-                        <a href="mailto:pravatkumar95@gmail.com" class="text-white-75 text-decoration-none text-break">pravatkumar95@gmail.com</a>
-                    </li>
                     <li class="d-flex align-items-start gap-2">
                         <i class="bi bi-geo-alt text-white fs-5"></i>
                         <span>Plot No. 124, Near Archana Enclave, Dumuduma, Bhubaneswar - 751019</span>

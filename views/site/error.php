@@ -14,7 +14,7 @@ use yii\web\HttpException;
 $statusCode = $exception instanceof HttpException ? $exception->statusCode : 500;
 $is404 = ($statusCode === 404);
 
-$this->title = ($is404 ? 'Page Not Found (404)' : 'Error ' . $statusCode) . ' | Solar Energy Odisha';
+$this->title = ($is404 ? 'Page Not Found (404)' : 'Error ' . $statusCode) . ' | OneSolar Odisha';
 
 // Never allow search engines to index error pages
 $this->registerMetaTag(['name' => 'robots', 'content' => 'noindex, follow'], 'robots');
@@ -62,7 +62,7 @@ $this->registerMetaTag(['name' => 'robots', 'content' => 'noindex, follow'], 'ro
                                     <a href="tel:+918658868780" class="btn btn-sm btn-outline-primary fw-bold text-start">
                                         <i class="bi bi-telephone-fill me-2"></i>+91 86588 68780
                                     </a>
-                                    <a href="https://wa.me/918658868780?text=<?= rawurlencode('Hello Solar Energy team, I encountered an issue on your website.') ?>" target="_blank" rel="noopener noreferrer" class="btn btn-sm btn-success fw-bold text-start">
+                                    <a href="https://wa.me/918658868780?text=<?= rawurlencode('Hello OneSolar team, I encountered an issue on your website.') ?>" target="_blank" rel="noopener noreferrer" class="btn btn-sm btn-success fw-bold text-start">
                                         <i class="bi bi-whatsapp me-2"></i>Chat on WhatsApp
                                     </a>
                                 </div>

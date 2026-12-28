@@ -6,8 +6,8 @@ use yii\helpers\Html;
 use yii\helpers\Url;
 
 $this->title = 'About OneSolar | Leading Solar EPC Company in Bhubaneswar, Odisha';
-$this->params['meta_description'] = 'OneSolar is Bhubaneswar\'s premier solar installation & EPC company located at Dumuduma. Authorized PM Surya Ghar partner with 10+ years engineering experience, 500+ commissioned installations across Odisha.';
-$this->params['meta_keywords'] = 'about OneSolar, solar company Bhubaneswar, solar panel installers Odisha, renewable energy Dumuduma, PM Surya Ghar vendor Bhubaneswar, solar EPC Odisha, authorized PM Surya Ghar partner, solar system maintenance Bhubaneswar';
+$this->params['meta_description'] = 'OneSolar is Bhubaneswar\'s rooftop solar installation & EPC company located at Dumuduma. PM Surya Ghar installation & subsidy assistance with 10+ years engineering experience across Odisha.';
+$this->params['meta_keywords'] = 'about OneSolar, solar company Bhubaneswar, solar panel installers Odisha, renewable energy Dumuduma, PM Surya Ghar Bhubaneswar, solar EPC Odisha, solar system maintenance Bhubaneswar';
 $this->params['og_title'] = 'About OneSolar | Leading Solar EPC Company in Bhubaneswar, Odisha';
 $this->params['og_description'] = 'Empowering homes, commercial enterprises, and agriculture across Odisha with clean, reliable solar power. Authorized PM Surya Ghar partner.';
 $this->params['og_image'] = Url::to('@web/images/about_who_we_are.webp', true);
@@ -64,7 +64,7 @@ $this->params['og_image'] = Url::to('@web/images/about_who_we_are.webp', true);
                 <div class="col-lg-6">
                     <div class="about-who-img-frame">
                         <img src="<?= Url::to('@web/images/about_who_we_are.webp') ?>" 
-                             alt="Solar Energy Company Team installing rooftop solar panels in Bhubaneswar Odisha" 
+                             alt="OneSolar Team installing rooftop solar panels in Bhubaneswar Odisha" 
                              width="1200"
                              height="896"
                              decoding="async"
@@ -101,7 +101,8 @@ $this->params['og_image'] = Url::to('@web/images/about_who_we_are.webp', true);
          ========================================================================= -->
     <section class="about-stats-banner py-4 py-lg-5 text-white">
         <div class="container">
-            <div class="row text-center g-4 justify-content-between align-items-center">
+            <div class="row text-center g-4 justify-content-center align-items-center">
+                <?php if (false): // Hidden pending owner verification of 500+, 10+ Yrs, and 100% TPCODL claims ?>
                 <!-- Stat 1 -->
                 <div class="col-6 col-md-3 stat-col stat-col-divider">
                     <div class="stat-icon-wrap mb-2">
@@ -112,7 +113,7 @@ $this->params['og_image'] = Url::to('@web/images/about_who_we_are.webp', true);
                 </div>
 
                 <!-- Stat 2 -->
-                <div class="col-6 col-md-3 stat-col stat-col-divider">
+                <div class="col-6 col-md-4 stat-col stat-col-divider">
                     <div class="stat-icon-wrap mb-2">
                         <i class="bi bi-clock-history text-info"></i>
                     </div>
@@ -121,16 +122,17 @@ $this->params['og_image'] = Url::to('@web/images/about_who_we_are.webp', true);
                 </div>
 
                 <!-- Stat 3 -->
-                <div class="col-6 col-md-3 stat-col stat-col-divider">
+                <div class="col-6 col-md-4 stat-col stat-col-divider">
                     <div class="stat-icon-wrap mb-2">
                         <i class="bi bi-speedometer2 text-success"></i>
                     </div>
                     <div class="stat-number">100%</div>
                     <div class="stat-text">TPCODL Net-Meter Compliance</div>
                 </div>
+                <?php endif; ?>
 
                 <!-- Stat 4 -->
-                <div class="col-6 col-md-3 stat-col">
+                <div class="col-12 col-md-6 stat-col">
                     <div class="stat-icon-wrap mb-2">
                         <i class="bi bi-shield-fill-check text-orange"></i>
                     </div>

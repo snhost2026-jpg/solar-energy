@@ -5,11 +5,11 @@
 use yii\helpers\Html;
 use yii\helpers\Url;
 
-$this->title = 'OneSolar | Solar Panel Installation & Rooftop Solar in Bhubaneswar, Odisha';
-$this->params['meta_description'] = 'OneSolar is Bhubaneswar\'s trusted rooftop solar installation company. Avail up to ₹78,000 PM Surya Ghar Central DBT subsidy, 300 free monthly units, and TPCODL net metering.';
-$this->params['meta_keywords'] = 'OneSolar Bhubaneswar, solar panel installation cost in Bhubaneswar, rooftop solar price in Bhubaneswar, solar installation company near me, best rooftop solar installer Odisha, PM Surya Ghar subsidy eligibility Odisha, 3kW rooftop solar installation cost Odisha, 5kW rooftop solar installation cost Bhubaneswar, residential solar EPC company Odisha, solar net metering TPCODL';
-$this->params['og_title'] = 'OneSolar | Solar Panel Installation & Rooftop Solar in Bhubaneswar, Odisha';
-$this->params['og_description'] = 'Switch to rooftop solar with OneSolar. Get up to ₹78,000 PM Surya Ghar Central DBT subsidy and reduce your electricity bills by up to 90% in Odisha.';
+$this->title = 'Rooftop Solar in Bhubaneswar | Up to ₹1,38,000 Subsidy';
+$this->params['meta_description'] = 'Rooftop solar in Bhubaneswar with up to ₹1,38,000 central + Odisha subsidy on 3 kW+ homes. Free site survey and net metering help.';
+$this->params['meta_keywords'] = 'rooftop solar in Bhubaneswar, solar company Bhubaneswar, best rooftop solar installer Odisha, Odisha state solar subsidy, 1,38,000 solar subsidy Odisha, 3kW solar price in Odisha after subsidy, rooftop solar Cuttack, rooftop solar Puri, solar loan for PM Surya Ghar, solar net metering TPCODL, ସୋଲାର ପ୍ୟାନେଲ';
+$this->params['og_title'] = 'Rooftop Solar in Bhubaneswar | Up to ₹1,38,000 Subsidy';
+$this->params['og_description'] = 'Rooftop solar in Bhubaneswar with up to ₹1,38,000 central + Odisha state subsidy on eligible 3 kW+ homes. Free site survey and TPCODL net metering help.';
 $this->params['og_image'] = preg_replace('/^http:\/\//i', 'https://', Url::to('@web/images/hero_solar_house.webp', true));
 
 $homeUrl = preg_replace('/^http:\/\//i', 'https://', Url::to(['/site/index'], true));
@@ -20,7 +20,7 @@ $this->params['schema_jsonld'] = [
     '@context' => 'https://schema.org',
     '@graph' => [
         [
-            '@type' => 'SolarEnergyCompany',
+            '@type' => 'LocalBusiness',
             '@id' => $homeUrl . '#organization',
             'name' => 'OneSolar',
             'legalName' => 'OneSolar Energy Solutions Odisha',
@@ -34,9 +34,8 @@ $this->params['schema_jsonld'] = [
                 'url' => $logoUrl,
             ],
             'image' => $heroImg,
-            'description' => 'Premier rooftop solar installer in Bhubaneswar, Odisha. Authorized PM Surya Ghar Muft Bijli Yojana partner providing subsidies, on-grid, off-grid and commercial solar installations.',
+            'description' => 'Rooftop solar installer in Bhubaneswar, Odisha providing on-grid, hybrid, commercial solar installations and PM Surya Ghar subsidy assistance.',
             'telephone' => '+91-86588-68780',
-            'email' => 'pravatkumar95@gmail.com',
             'priceRange' => '₹₹',
             'address' => [
                 '@type' => 'PostalAddress',
@@ -76,8 +75,8 @@ $this->params['schema_jsonld'] = [
             '@type' => 'WebSite',
             '@id' => $homeUrl . '#website',
             'url' => $homeUrl,
-            'name' => 'Solar Energy',
-            'description' => 'PM Surya Ghar Muft Bijli Yojana & Rooftop Solar in Odisha',
+            'name' => 'OneSolar',
+            'description' => 'Rooftop Solar & PM Surya Ghar Subsidy Assistance in Odisha',
             'publisher' => [
                 '@id' => $homeUrl . '#organization',
             ],
@@ -108,7 +107,7 @@ $this->params['schema_jsonld'] = [
                     'name' => 'How much subsidy do I get under PM Surya Ghar Yojana?',
                     'acceptedAnswer' => [
                         '@type' => 'Answer',
-                        'text' => 'For 1 kW system you receive ₹30,000, for 2 kW you receive ₹60,000, and for 3 kW or higher you receive the maximum Central Government subsidy of ₹78,000 transferred directly to your bank account via DBT.',
+                        'text' => 'For eligible residential households in Odisha, central + Odisha state subsidy totals up to ₹55,000 for 1 kW (₹30,000 central + ₹25,000 state), ₹1,10,000 for 2 kW (₹60,000 central + ₹50,000 state), and ₹1,38,000 for 3 kW and above (₹78,000 central + ₹60,000 state). State top-up availability should be confirmed at the time of application.',
                     ],
                 ],
                 [
@@ -116,7 +115,7 @@ $this->params['schema_jsonld'] = [
                     'name' => 'How do I apply for the rooftop solar subsidy in Odisha?',
                     'acceptedAnswer' => [
                         '@type' => 'Answer',
-                        'text' => 'You can register directly on the national portal pmsuryaghar.gov.in or contact our team at Solar Energy Dumuduma (+91 86588 68780). We handle the entire documentation, DISCOM net-metering approvals, and subsidy filing for you.',
+                        'text' => 'You can register directly on the national portal pmsuryaghar.gov.in or contact OneSolar Dumuduma (+91 86588 68780). We assist with documentation, DISCOM net-metering approvals, and subsidy filing.',
                     ],
                 ],
                 [
@@ -152,16 +151,16 @@ $this->params['schema_jsonld'] = [
                 <!-- Hero Left Content -->
                 <div class="col-lg-6 col-xl-5 hero-left-content">
                     <div class="section-tag-badge mb-2">
-                        <span class="tag-dash"></span> CLEAN ENERGY. STRONGER INDIA.
+                        <span class="tag-dash"></span> BIJLI BILL KAM, SUBSIDY ZYADA
                     </div>
                     
                     <h1 class="hero-headline mb-3">
-                        <span class="headline-part-navy d-block">Rooftop Solar Solutions</span>
-                        <span class="headline-part-orange d-block">in Bhubaneswar, Odisha</span>
+                        <span class="headline-part-navy d-block">Rooftop Solar in Bhubaneswar:</span>
+                        <span class="headline-part-orange d-block">Get Up to ₹1,38,000 Subsidy</span>
                     </h1>
 
                     <p class="hero-subtext mb-4">
-                        Switch to clean, reliable solar with <strong>OneSolar</strong>. Avail up to ₹78,000 central subsidy under PM Surya Ghar Yojana and reduce your monthly electricity bills by up to 80–90%.
+                        Switch to clean, reliable solar panels (<strong>ସୋଲାର ପ୍ୟାନେଲ</strong>) with <strong>OneSolar</strong> across Bhubaneswar, Cuttack &amp; Puri. Eligible 3 kW+ homes can avail up to ₹1,38,000 combined central + Odisha state subsidy under PM Surya Ghar Yojana* and reduce monthly electricity bills by up to 80–90%.
                     </p>
 
                     <div class="hero-cta-group d-flex flex-wrap align-items-center gap-3 mb-4 mb-lg-5">
@@ -241,34 +240,34 @@ $this->params['schema_jsonld'] = [
             <div class="row text-center g-4 stats-row justify-content-between">
                 <div class="col-6 col-md-3 stat-col">
                     <div class="stat-icon-wrapper mb-2">
-                        <i class="bi bi-people-fill"></i>
+                        <i class="bi bi-shield-check"></i>
                     </div>
-                    <div class="stat-number">10,00,000+</div>
-                    <div class="stat-caption">Homes Registered</div>
-                </div>
-
-                <div class="col-6 col-md-3 stat-col">
-                    <div class="stat-icon-wrapper mb-2">
-                        <i class="bi bi-lightning-charge-fill text-warning"></i>
-                    </div>
-                    <div class="stat-number">500 MW+</div>
-                    <div class="stat-caption">Solar Capacity Installed</div>
+                    <div class="stat-number">25 Years</div>
+                    <div class="stat-caption">Panel Performance Warranty</div>
                 </div>
 
                 <div class="col-6 col-md-3 stat-col">
                     <div class="stat-icon-wrapper mb-2">
                         <i class="bi bi-currency-rupee text-success"></i>
                     </div>
-                    <div class="stat-number">₹750 Cr+</div>
-                    <div class="stat-caption">Subsidy Released</div>
+                    <div class="stat-number">₹1,38,000*</div>
+                    <div class="stat-caption">Central + Odisha Subsidy</div>
                 </div>
 
                 <div class="col-6 col-md-3 stat-col">
                     <div class="stat-icon-wrapper mb-2">
-                        <i class="bi bi-globe-americas text-info"></i>
+                        <i class="bi bi-lightning-charge-fill text-warning"></i>
                     </div>
-                    <div class="stat-number">28+</div>
-                    <div class="stat-caption">States Covered</div>
+                    <div class="stat-number">TPCODL</div>
+                    <div class="stat-caption">Net Metering Assistance</div>
+                </div>
+
+                <div class="col-6 col-md-3 stat-col">
+                    <div class="stat-icon-wrapper mb-2">
+                        <i class="bi bi-house-check-fill text-info"></i>
+                    </div>
+                    <div class="stat-number">Free</div>
+                    <div class="stat-caption">Site Survey in Odisha</div>
                 </div>
             </div>
         </div>
@@ -621,7 +620,7 @@ $this->params['schema_jsonld'] = [
 
                             <!-- 4 Benefit Cards Grid (Arranged in 4 Structured Cards) -->
                             <div class="surya-v2-benefits-grid mb-4">
-                                <!-- Card 1: Up to ₹78,000 Subsidy -->
+                                <!-- Card 1: Up to ₹1,38,000 Subsidy -->
                                 <div class="surya-v2-benefit-card">
                                     <div class="d-flex align-items-center justify-content-between mb-2">
                                         <div class="surya-v2-icon-box icon-box-orange">
@@ -629,8 +628,8 @@ $this->params['schema_jsonld'] = [
                                         </div>
                                         <span class="surya-card-star-tag"><i class="bi bi-star-fill me-1"></i>DBT</span>
                                     </div>
-                                    <div class="surya-card-title">Up to ₹78,000</div>
-                                    <div class="surya-card-sub">Central Subsidy (CFA)</div>
+                                    <div class="surya-card-title">Up to ₹1,38,000</div>
+                                    <div class="surya-card-sub">Central + Odisha Subsidy*</div>
                                 </div>
 
                                 <!-- Card 2: Lower Electricity Bills -->
@@ -692,8 +691,8 @@ $this->params['schema_jsonld'] = [
                                 <span class="badge bg-warning text-dark fw-bold"><i class="bi bi-star-fill me-1"></i>1 Crore+ Homes</span>
                                 <span class="small fw-bold text-success">Official DBT</span>
                             </div>
-                            <div class="fw-bold text-navy" style="font-size: 0.85rem;">Up to ₹78,000 Govt. Subsidy</div>
-                            <div class="text-muted" style="font-size: 0.74rem;">Direct bank transfer for 3 kW+ residential rooftop solar</div>
+                            <div class="fw-bold text-navy" style="font-size: 0.85rem;">Up to ₹1,38,000 Subsidy*</div>
+                            <div class="text-muted" style="font-size: 0.74rem;">Central ₹78k + Odisha state ₹60k (3 kW+ eligible homes)</div>
                         </div>
                     </div>
                 </div>
@@ -709,7 +708,7 @@ $this->params['schema_jsonld'] = [
             <div class="section-tag-badge mb-1">
                 <span class="tag-dash"></span> BENEFITS
             </div>
-            <h2 class="section-heading mb-4 mb-lg-5">Why Choose Solar Energy?</h2>
+            <h2 class="section-heading mb-4 mb-lg-5">Why Choose OneSolar?</h2>
 
             <div class="row align-items-center g-4 g-lg-5">
                 <!-- Left: 4 Benefits List -->
@@ -779,6 +778,7 @@ $this->params['schema_jsonld'] = [
         </div>
     </section>
 
+    <?php if (false): // Hidden pending owner verification of project case studies and savings figures ?>
     <!-- ==========================================
          WHAT HOMEOWNERS SAY (TESTIMONIALS)
          ========================================== -->
@@ -960,6 +960,146 @@ $this->params['schema_jsonld'] = [
                         <div class="border-top pt-3 d-flex align-items-center justify-content-between small text-muted">
                             <span><i class="bi bi-geo-alt-fill text-orange me-1"></i>VIP Road, Puri</span>
                             <span class="text-success fw-semibold"><i class="bi bi-patch-check-fill me-1"></i>Commissioned</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <?php endif; ?>
+
+    <!-- ==========================================
+         EXAMPLE SYSTEMS (ILLUSTRATIVE CONFIGURATIONS)
+         ========================================== -->
+    <section id="example-systems" class="reviews-section py-5 bg-light-soft">
+        <div class="container">
+            <div class="d-flex flex-wrap justify-content-between align-items-end mb-4">
+                <div>
+                    <div class="section-tag-badge mb-1">
+                        <span class="tag-dash"></span> EXAMPLE SYSTEMS
+                    </div>
+                    <h2 class="section-heading mb-1">Rooftop Solar Setups for Odisha Homes</h2>
+                    <p class="text-muted small mb-0">Illustrative configurations. Final design depends on a site survey.</p>
+                </div>
+                <div class="section-nav-arrows d-flex gap-2 mt-3 mt-md-0">
+                    <button class="nav-arrow-circle" id="revPrev" aria-label="Previous Example Systems">
+                        <i class="bi bi-arrow-left"></i>
+                    </button>
+                    <button class="nav-arrow-circle" id="revNext" aria-label="Next Example Systems">
+                        <i class="bi bi-arrow-right"></i>
+                    </button>
+                </div>
+            </div>
+
+            <!-- 4 Example System Cards Horizontal Scroller -->
+            <div class="d-flex gap-4 products-scroll-container pb-2" id="testimonialScroller">
+                <!-- Example 1: 3 kW Home -->
+                <div class="flex-shrink-0" style="width: 360px; max-width: 85vw;">
+                    <div class="testimonial-card p-4 h-100 d-flex flex-column justify-content-between">
+                        <div>
+                            <div class="d-flex align-items-center justify-content-between mb-3">
+                                <span class="badge bg-success text-white px-2 py-1 small fw-bold">
+                                    <i class="bi bi-house-door-fill me-1"></i> Residential
+                                </span>
+                                <span class="badge bg-light text-muted border">On-Grid</span>
+                            </div>
+                            <h4 class="fw-bold text-navy fs-6 mb-2">3 kW Home</h4>
+                            <p class="text-muted small mb-3">
+                                Tier-1 Mono PERC solar modules mounted on an RCC flat terrace with an elevated HDG structure to keep terrace space usable, paired with a grid-tied inverter.
+                            </p>
+                            <div class="p-2 rounded bg-light border mb-3 small">
+                                <div class="d-flex justify-content-between text-muted">
+                                    <span>Eligible Household Subsidy:</span>
+                                    <span class="fw-bold text-success">Up to ₹1,38,000*</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="border-top pt-3 small text-muted">
+                            *Central + Odisha state top-up for eligible residential households.
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Example 2: 5 kW Three-Phase Home -->
+                <div class="flex-shrink-0" style="width: 360px; max-width: 85vw;">
+                    <div class="testimonial-card p-4 h-100 d-flex flex-column justify-content-between">
+                        <div>
+                            <div class="d-flex align-items-center justify-content-between mb-3">
+                                <span class="badge bg-primary text-white px-2 py-1 small fw-bold">
+                                    <i class="bi bi-lightning-charge-fill me-1"></i> Residential
+                                </span>
+                                <span class="badge bg-light text-muted border">Three-Phase Sync</span>
+                            </div>
+                            <h4 class="fw-bold text-navy fs-6 mb-2">5 kW Three-Phase Home</h4>
+                            <p class="text-muted small mb-3">
+                                High-efficiency bifacial solar modules with a three-phase grid-tied inverter, concealed heavy-duty wiring, and bi-directional net meter integration.
+                            </p>
+                            <div class="p-2 rounded bg-light border mb-3 small">
+                                <div class="d-flex justify-content-between text-muted">
+                                    <span>Eligible Household Subsidy:</span>
+                                    <span class="fw-bold text-success">Up to ₹1,38,000*</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="border-top pt-3 small text-muted">
+                            *Central + Odisha state top-up for eligible residential households.
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Example 3: 5 kW with Battery Backup -->
+                <div class="flex-shrink-0" style="width: 360px; max-width: 85vw;">
+                    <div class="testimonial-card p-4 h-100 d-flex flex-column justify-content-between">
+                        <div>
+                            <div class="d-flex align-items-center justify-content-between mb-3">
+                                <span class="badge bg-warning text-dark px-2 py-1 small fw-bold">
+                                    <i class="bi bi-battery-charging me-1"></i> Hybrid Storage
+                                </span>
+                                <span class="badge bg-light text-muted border">Backup Power</span>
+                            </div>
+                            <h4 class="fw-bold text-navy fs-6 mb-2">5 kW with Battery Backup</h4>
+                            <p class="text-muted small mb-3">
+                                Hybrid solar inverter paired with LiFePO4 battery storage designed to supply backup power to essential home appliances during grid outages.
+                            </p>
+                            <div class="p-2 rounded bg-light border mb-3 small">
+                                <div class="d-flex justify-content-between text-muted mb-1">
+                                    <span>Eligible Household Subsidy:</span>
+                                    <span class="fw-bold text-success">Up to ₹1,38,000*</span>
+                                </div>
+                                <div class="text-muted" style="font-size: 0.78rem;">
+                                    Subsidy does not cover battery cost.
+                                </div>
+                            </div>
+                        </div>
+                        <div class="border-top pt-3 small text-muted">
+                            *Central + Odisha state top-up for eligible residential households.
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Example 4: 10 kW Commercial -->
+                <div class="flex-shrink-0" style="width: 360px; max-width: 85vw;">
+                    <div class="testimonial-card p-4 h-100 d-flex flex-column justify-content-between">
+                        <div>
+                            <div class="d-flex align-items-center justify-content-between mb-3">
+                                <span class="badge bg-dark text-white px-2 py-1 small fw-bold">
+                                    <i class="bi bi-building-fill me-1"></i> Commercial
+                                </span>
+                                <span class="badge bg-light text-muted border">Rooftop System</span>
+                            </div>
+                            <h4 class="fw-bold text-navy fs-6 mb-2">10 kW Commercial</h4>
+                            <p class="text-muted small mb-3">
+                                Commercial rooftop solar plant with hot-dip galvanized mounting structure, three-phase inverter setup, and remote Wi-Fi monitoring app support.
+                            </p>
+                            <div class="p-2 rounded bg-light border mb-3 small">
+                                <div class="d-flex justify-content-between text-muted">
+                                    <span>Subsidy Eligibility:</span>
+                                    <span class="fw-semibold text-muted">No subsidy for commercial systems</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="border-top pt-3 small text-muted">
+                            Commercial systems are not eligible for residential subsidy.
                         </div>
                     </div>
                 </div>
@@ -1294,7 +1434,7 @@ $this->params['schema_jsonld'] = [
                                 </div>
                                 <div class="d-flex align-items-center gap-3 p-2 px-3 rounded-3 bg-white border">
                                     <span class="badge rounded-pill bg-success">Stage 3</span>
-                                    <div class="small"><strong class="text-navy">Direct Bank Subsidy:</strong> Up to ₹78,000 Central Govt. subsidy credited directly to your bank account!</div>
+                                    <div class="small"><strong class="text-navy">Direct Bank Subsidy:</strong> Up to ₹78,000 Central + ₹60,000 Odisha state subsidy (up to ₹1,38,000 total*) for eligible residential homes!</div>
                                 </div>
                             </div>
                         </div>
@@ -1302,39 +1442,43 @@ $this->params['schema_jsonld'] = [
                         <div class="col-lg-6">
                             <div class="p-4 rounded-4 bg-white border shadow-sm">
                                 <div class="d-flex align-items-center justify-content-between mb-3">
-                                    <h4 class="fw-bold text-navy fs-5 mb-0">Official PM Surya Ghar Subsidy Slabs</h4>
-                                    <span class="badge bg-success-subtle text-success border border-success-subtle">MNRE, Govt. of India</span>
+                                    <h4 class="fw-bold text-navy fs-5 mb-0">PM Surya Ghar Subsidy Slabs (Odisha)</h4>
+                                    <span class="badge bg-success-subtle text-success border border-success-subtle">Central + State*</span>
                                 </div>
                                 <div class="table-responsive mb-2">
                                     <table class="table table-sm table-bordered align-middle mb-0 small">
                                         <thead class="table-light">
                                             <tr>
-                                                <th>Eligible Rooftop Capacity</th>
-                                                <th>Central Subsidy (CFA)</th>
-                                                <th>Official Calculation Rule</th>
+                                                <th>System Size</th>
+                                                <th>Central</th>
+                                                <th>Odisha State*</th>
+                                                <th>Total Up To</th>
                                             </tr>
                                         </thead>
                                         <tbody>
                                             <tr>
                                                 <td class="fw-bold text-navy">1 kW</td>
-                                                <td class="fw-bold text-success">₹30,000</td>
-                                                <td class="text-muted">₹30,000 for the 1st kW</td>
+                                                <td class="text-muted">₹30,000</td>
+                                                <td class="text-muted">₹25,000</td>
+                                                <td class="fw-bold text-success">₹55,000</td>
                                             </tr>
                                             <tr>
                                                 <td class="fw-bold text-navy">2 kW</td>
-                                                <td class="fw-bold text-success">₹60,000</td>
-                                                <td class="text-muted">₹30,000 per kW (up to 2 kW)</td>
+                                                <td class="text-muted">₹60,000</td>
+                                                <td class="text-muted">₹50,000</td>
+                                                <td class="fw-bold text-success">₹1,10,000</td>
                                             </tr>
                                             <tr style="background-color: #fff7ed;">
                                                 <td class="fw-bold text-navy">3 kW &amp; Above <span class="badge bg-warning text-dark ms-1">Popular</span></td>
-                                                <td class="fw-bold text-orange">₹78,000 <span class="badge bg-secondary ms-1">Max Cap</span></td>
-                                                <td class="text-muted">₹60,000 + ₹18,000 for 3rd kW (capped at ₹78,000)</td>
+                                                <td class="text-muted">₹78,000</td>
+                                                <td class="text-muted">₹60,000</td>
+                                                <td class="fw-bold text-orange">₹1,38,000</td>
                                             </tr>
                                         </tbody>
                                     </table>
                                 </div>
                                 <div class="p-2 rounded bg-light border mb-3" style="font-size: 0.74rem; line-height: 1.45; color: #475569;">
-                                    <strong>*Important Eligibility &amp; Compliance Notes:</strong> Central Financial Assistance (CFA) applies strictly to residential individual households. Commercial and industrial consumers are not eligible for residential CFA (commercial entities can benefit from Section 32 40% accelerated tax depreciation). Actual subsidy disbursement depends on TPCODL/DISCOM technical feasibility approval and MNRE national portal verification. Guidelines can be verified at <a href="https://pmsuryaghar.gov.in" target="_blank" rel="noopener noreferrer" class="text-decoration-underline text-navy fw-semibold">pmsuryaghar.gov.in</a>.
+                                    <strong>*Important Eligibility &amp; Compliance Notes:</strong> Applies strictly to eligible residential individual households. Commercial and industrial consumers are not eligible for residential subsidies (commercial entities can benefit from Section 32 40% accelerated tax depreciation). Odisha state top-up is listed as running through 2026–27; confirm active status and final eligibility during survey/application. Verify central guidelines at <a href="https://pmsuryaghar.gov.in" target="_blank" rel="noopener noreferrer" class="text-decoration-underline text-navy fw-semibold">pmsuryaghar.gov.in</a>.
                                 </div>
 
                                 <div class="d-flex flex-wrap justify-content-between align-items-center gap-2 pt-2">
@@ -1413,7 +1557,7 @@ $this->params['schema_jsonld'] = [
                             </h3>
                             <div id="collapseThree" class="accordion-collapse collapse" aria-labelledby="headingThree" data-bs-parent="#faqAccordion">
                                 <div class="accordion-body faq-answer-text">
-                                    Under the PM Surya Ghar: Muft Bijli Yojana in Odisha, residential consumers receive a direct Central Government DBT subsidy of <strong>₹30,000 for a 1 kW system</strong>, <strong>₹60,000 for a 2 kW system</strong>, and <strong>₹78,000 for systems 3 kW or higher</strong>. The subsidy is credited directly to your bank account via Direct Benefit Transfer (DBT) by MNRE following TPCODL / DISCOM inspection and net-meter commissioning.
+                                    For eligible residential households in Odisha, combined <strong>Central + Odisha state subsidy</strong> totals up to <strong>₹55,000 for 1 kW</strong> (₹30,000 central + ₹25,000 state), <strong>₹1,10,000 for 2 kW</strong> (₹60,000 central + ₹50,000 state), and <strong>₹1,38,000 for 3 kW and above</strong> (₹78,000 central + ₹60,000 state). The central share is credited via Direct Benefit Transfer (DBT) after DISCOM inspection and net-meter commissioning. State top-up availability is subject to active Odisha government scheme guidelines (verify during application).
                                 </div>
                             </div>
                         </div>

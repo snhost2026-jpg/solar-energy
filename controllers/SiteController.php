@@ -174,6 +174,16 @@ class SiteController extends Controller
         );
 
         if ($contact) {
+            // Persist contact page enquiries to Admin Panel storage (DB or runtime/admin_inquiries.json)
+            // so enquiries are never lost even when mailer useFileTransport is enabled.
+            ExpertInquiry::create([
+                'name' => $model->name,
+                'phone' => $model->phone,
+                'email' => $model->email,
+                'topic' => $model->subject !== '' ? $model->subject : 'Contact Page Enquiry',
+                'message' => $model->body,
+            ]);
+
             Yii::$app->session->setFlash(
                 'success',
                 'Thank you for contacting us. We will respond to you as soon as possible.',
@@ -196,13 +206,33 @@ class SiteController extends Controller
     }
 
     /**
-     * Displays products page.
+     * Displays products page (with 301 redirect from legacy ?product= query URLs).
      *
-     * @return string
+     * @param string|null $product
+     * @return Response|string
      */
-    public function actionProducts(): string
+    public function actionProducts(?string $product = null): Response|string
     {
-        return $this->render('products');
+        $validSlugs = [
+            'solar-panels',
+            'solar-inverters',
+            'solar-batteries',
+            'mounting-structures',
+            'monitoring-systems',
+            'solar-water-pump',
+            'solar-water-heater',
+            'solar-street-lights',
+        ];
+
+        $rawQuery = Yii::$app->request->queryString;
+        if ($product !== null && in_array($product, $validSlugs, true) && str_contains($rawQuery, 'product=')) {
+            return $this->redirect(['/site/products', 'product' => $product], 301);
+        }
+
+        return $this->render('products', [
+            'initialProductSlug' => ($product !== null && in_array($product, $validSlugs, true)) ? $product : 'solar-panels',
+            'isCategoryPage' => ($product !== null && in_array($product, $validSlugs, true)),
+        ]);
     }
 
     public function beforeAction($action): bool
@@ -225,13 +255,33 @@ class SiteController extends Controller
     }
 
     /**
-     * Displays solar blog and educational guides.
+     * Displays solar blog and educational guides (with 301 redirect from legacy ?post= query URLs).
      *
-     * @return string
+     * @param string|null $post
+     * @return Response|string
      */
-    public function actionBlog(): string
+    public function actionBlog(?string $post = null): Response|string
     {
-        return $this->render('blog');
+        $validPosts = [
+            'solar-installation-cost-guide',
+            'benefits-rooftop-solar-panels',
+            'ongrid-vs-offgrid-vs-hybrid',
+            'how-much-electricity-5kw-solar-generates',
+            'solar-panel-maintenance-guide',
+            'pm-surya-ghar-subsidy-guide',
+            'choose-right-solar-system-home',
+            'solar-water-pump-agriculture',
+            'solar-ev-charging-at-home',
+        ];
+
+        $rawQuery = Yii::$app->request->queryString;
+        if ($post !== null && in_array($post, $validPosts, true) && str_contains($rawQuery, 'post=')) {
+            return $this->redirect(['/site/blog', 'post' => $post], 301);
+        }
+
+        return $this->render('blog', [
+            'postSlug' => ($post !== null && in_array($post, $validPosts, true)) ? $post : null,
+        ]);
     }
 
     /**
